@@ -1,7 +1,5 @@
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
-joblib
-jupyter
+streamlit
+pandas==2.3.3
+numpy==2.3.3
+scikit-learn==1.8.0
+joblib==1.5.3
